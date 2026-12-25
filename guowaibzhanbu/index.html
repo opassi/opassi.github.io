@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国外b站不收费_海外看B站免流方案_哔哩哔哩省钱攻略</title>
+<meta name="description" content="国外b站不收费实用指南：解析海外看哔哩哔哩的地区限制、会员权益与流量开销，提供免流、缓存、画质设置等可落地的省钱方案。">
+<meta name="keywords" content="国外b站不收费,海外看B站免流,哔哩哔哩省钱攻略,海外看哔哩哔哩,留学追番">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2f5fe0">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国外b站不收费",
+  "alternateName": "海外看哔哩哔哩省钱攻略",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "国外b站不收费实用指南：解析海外看哔哩哔哩的地区限制、会员权益与流量开销，提供免流、缓存、画质设置等可落地的省钱方案。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "国外b站不收费",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "国外b站不收费是真的吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "内容本身一直免费，弹幕、动态、关注列表与大部分视频都不需要额外付费。海外的成本主要来自跨境流量、会员特权和线路质量，把这三项管好就能长期保持低成本。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么番剧会提示地区限制？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "版权内容按地区分区授权，部分番剧在海外无法播放属于授权范围问题，不是付费墙。可以改看同一分区的免费内容，或关注官方公布的海外可看清单。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "留学期间用手机流量看会超支吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "把默认清晰度压到 540P，缓存权限设为仅 WiFi，出门前先离线缓存，通勤时段离线播放，基本不会出现流量超支。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "大会员在海外还能用吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "会员权益以账号地区与授权规则为准，部分内容会因分区不同而变化。建议只在追番季开通月度会员，配合活动券使用，避免整年闲置。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "需要额外购买加速服务吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先测延迟和丢包再决定。延迟稳定在 150ms 以内、丢包低于 1% 的线路足够流畅，盲目购买加速包往往只是多一笔支出。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#101b2b;
+  --ink-2:#33465f;
+  --muted:#5d6f8b;
+  --paper:#f4f7fd;
+  --card:#ffffff;
+  --brand:#2f5fe0;
+  --brand-2:#1f3fa8;
+  --brand-soft:#e7eeff;
+  --accent:#f2568b;
+  --line:#e0e8f6;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(16,27,43,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font-family:inherit}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .7rem;letter-spacing:.2px}
+p{margin:0 0 1rem}
+.eyebrow{
+  display:inline-block;
+  font-size:.8rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--brand-2);
+  background:var(--brand-soft);
+  border-radius:999px;
+  padding:.25rem .85rem;
+  margin:0 0 .9rem;
+  font-weight:600;
+}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:60;
+  background:rgba(244,247,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:.7rem 0;
+  position:relative;
+}
+.logo{
+  font-size:1.02rem;
+  font-weight:800;
+  letter-spacing:.5px;
+  text-decoration:none;
+  color:var(--ink);
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+}
+.logo::before{
+  content:"";
+  width:.62rem;height:.62rem;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.main-nav ul{
+  display:flex;
+  gap:.25rem;
+  list-style:none;
+  margin:0;padding:0;
+  flex-wrap:wrap;
+}
+.main-nav a{
+  display:inline-block;
+  padding:.45rem .8rem;
+  border-radius:999px;
+  text-decoration:none;
+  font-size:.94rem;
+  color:var(--ink-2);
+  transition:background .2s ease,color .2s ease;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-2)}
+.main-nav a:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.nav-toggle{
+  display:none;
+  flex-direction:column;
+  gap:5px;
+  justify-content:center;
+  width:44px;height:40px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:#fff;
+  cursor:pointer;
+}
+.nav-toggle span{
+  display:block;height:2px;width:20px;margin:0 auto;
+  background:var(--ink);border-radius:2px;
+  transition:transform .2s ease,opacity .2s ease;
+}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:clamp(2rem,5vw,4.2rem) 0 clamp(2rem,5vw,3.6rem);
+  background:
+    radial-gradient(900px 420px at 88% 8%,rgba(47,95,224,.14),transparent 65%),
+    radial-gradient(700px 380px at 6% 92%,rgba(242,86,139,.12),transparent 62%);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+.hero h1{font-size:clamp(1.75rem,4.1vw,2.9rem);font-weight:800}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.08rem);max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem}
+.btn{
+  display:inline-block;
+  padding:.72rem 1.35rem;
+  border-radius:999px;
+  font-size:.95rem;
+  font-weight:600;
+  text-decoration:none;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,95,224,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-2);box-shadow:0 12px 26px rgba(47,95,224,.34)}
+.btn-ghost{background:#fff;color:var(--brand-2);border-color:#c3d4fb}
+.btn-ghost:hover{transform:translateY(-2px);background:var(--brand-soft)}
+.btn:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.hero-stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:.9rem;
+  list-style:none;margin:0;padding:0;
+}
+.hero-stats li{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:.85rem .9rem;
+  box-shadow:0 4px 14px rgba(16,27,43,.05);
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-2);line-height:1.2}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+.hero-figure{
+  margin:0;
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+  background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--muted);
+  padding:.6rem .9rem;border-top:1px solid var(--line);
+}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800}
+.section-head p{color:var(--muted);margin:0}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin:1.6rem 0 1.4rem;
+}
+.search-field{flex:1 1 250px;min-width:200px}
+.search-field input{
+  width:100%;
+  padding:.72rem 1.05rem;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:#fff;
+  font-size:.95rem;
+  color:var(--ink);
+  font-family:inherit;
+}
+.search-field input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,95,224,.16)}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-tag{
+  padding:.42rem .9rem;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:#fff;
+  cursor:pointer;
+  font-size:.86rem;
+  color:var(--ink-2);
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.filter-tag:hover{border-color:#c3d4fb;color:var(--brand-2)}
+.filter-tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-tag:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.empty-note{
+  background:#fff;border:1px dashed #c9d7f3;border-radius:14px;
+  padding:1rem 1.2rem;color:var(--muted);font-size:.92rem;
+}
+
+/* ---------- Cards ---------- */
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(265px,1fr));
+  gap:1.15rem;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.35rem 1.4rem 1.1rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+  border-color:#c3d4fb;
+}
+.card .tag{
+  align-self:flex-start;
+  background:var(--brand-soft);
+  color:var(--brand-2);
+  border-radius:999px;
+  padding:.12rem .75rem;
+  font-size:.76rem;
+  font-weight:600;
+  margin-bottom:.7rem;
+}
+.card h3{font-size:1.08rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:1rem;flex:1}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  border-top:1px dashed var(--line);
+  padding-top:.8rem;
+}
+.like,.fav{
+  border:1px solid var(--line);
+  background:#fff;
+  border-radius:999px;
+  padding:.32rem .8rem;
+  font-size:.83rem;
+  color:var(--ink-2);
+  cursor:pointer;
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.like:hover,.fav:hover{border-color:#c3d4fb;color:var(--brand-2)}
+.like.active{background:#ffe9f0;border-color:#f7b5cc;color:#bd2a5c}
+.fav[aria-pressed="true"]{background:var(--brand-soft);border-color:#b9cdf8;color:var(--brand-2)}
+.like:focus-visible,.fav:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+
+/* ---------- Analysis ---------- */
+.analysis{background:#eef3fd}
+.split{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.split h3{font-size:1.12rem;margin-top:1.4rem}
+.split p{color:var(--ink-2)}
+.note-list{
+  list-style:none;margin:1.4rem 0 0;padding:0;
+  display:grid;gap:.6rem;
+}
+.note-list li{
+  background:#fff;
+  border:1px solid var(--line);
+  border-left:4px solid var(--brand);
+  border-radius:12px;
+  padding:.75rem 1rem;
+  font-size:.93rem;
+  color:var(--ink-2);
+}
+
+/* ---------- Steps ---------- */
+.steps-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:1.15rem;
+}
+.step{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.5rem 1.4rem;
+  position:relative;
+  overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step .num{
+  font-size:2.4rem;
+  font-weight:800;
+  color:rgba(47,95,224,.16);
+  line-height:1;
+  display:block;
+  margin-bottom:.6rem;
+}
+.step h3{font-size:1.05rem}
+.step p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* ---------- News ---------- */
+.news{background:linear-gradient(180deg,#eef3fd 0%,var(--paper) 100%)}
+.news-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.15rem;
+}
+.news-card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.news-card .body{padding:1.05rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.4rem}
+.news-card .date{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.news-card h3{font-size:1rem;margin:0}
+.news-card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.quotes{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1.15rem;
+  margin-top:1.7rem;
+}
+.quote{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.2rem 1.3rem;
+  font-size:.93rem;
+  color:var(--ink-2);
+}
+.quote cite{display:block;margin-top:.6rem;font-style:normal;font-size:.82rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq-wrap{max-width:52rem}
+.faq-item{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  margin-bottom:.7rem;
+  overflow:hidden;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.faq-item.open{border-color:#c3d4fb;box-shadow:0 6px 18px rgba(47,95,224,.1)}
+.faq-q{
+  width:100%;
+  text-align:left;
+  background:none;
+  border:0;
+  padding:1.05rem 1.2rem;
+  font-size:1rem;
+  font-weight:700;
+  color:var(--ink);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+  cursor:pointer;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand);font-weight:700}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-q:focus-visible{outline:3px solid var(--brand);outline-offset:-3px}
+.faq-a{
+  max-height:0;
+  overflow:hidden;
+  padding:0 1.2rem;
+  transition:max-height .32s ease,padding .32s ease;
+  font-size:.93rem;
+  color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#1d3a9c 100%);
+  color:#fff;
+  border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem;
+}
+.cta-band h2{font-size:clamp(1.2rem,2.4vw,1.7rem);margin:0 0 .4rem;font-weight:800}
+.cta-band p{margin:0;color:#dbe5ff;font-size:.94rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-2);border-color:#fff}
+.cta-band .btn-ghost:hover{background:#e7eeff}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#0d1726;
+  color:#c7d3e6;
+  padding:2.6rem 0 1.4rem;
+  margin-top:opacity 0;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;
+  gap:1.8rem;
+}
+.site-footer .logo{color:#fff;font-size:1.05rem}
+.site-footer h3{font-size:.94rem;color:#fff;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer p{font-size:.88rem;color:#9fb0c9;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer ul a{
+  text-decoration:none;color:#c7d3e6;font-size:.89rem;
+  transition:color .2s ease;
+}
+.site-footer ul a:hover{color:#8fb2ff}
+.site-footer ul a:focus-visible{outline:3px solid #8fb2ff;outline-offset:2px}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.1);
+  margin-top:2rem;
+  padding-top:1.1rem;
+  font-size:.8rem;
+  color:#8395b0;
+  text-align:center;
+}
+
+/* ---------- Toast & Back to top ---------- */
+.toast{
+  position:fixed;
+  left:50%;
+  bottom:2rem;
+  transform:translate(-50%,20px);
+  background:var(--ink);
+  color:#fff;
+  padding:.7rem 1.25rem;
+  border-radius:999px;
+  font-size:.89rem;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  z-index:120;
+  max-width:min(90vw,26rem);
+  text-align:center;
+  box-shadow:0 12px 28px rgba(16,27,43,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;
+  right:1.2rem;
+  bottom:1.2rem;
+  width:46px;height:46px;
+  border-radius:50%;
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--brand-2);
+  box-shadow:var(--shadow);
+  cursor:pointer;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  font-size:1.1rem;
+  z-index:100;
+  transition:transform .2s ease,background .2s ease;
+}
+.to-top.show{display:flex}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-soft)}
+.to-top:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid > div:first-child{grid-column:1 / -1}
+}
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;
+    left:0;right:0;
+    top:100%;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:14px;
+    box-shadow:var(--shadow);
+    padding:.5rem;
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{display:block;padding:.7rem .9rem}
+}
+@media (max-width:640px){
+  .wrap{width:min(1180px,100% - 1.6rem)}
+  .hero-stats{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .card-foot{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home">国外b站不收费</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#plans">省钱方案</a></li>
+        <li><a href="#analysis">费用解析</a></li>
+        <li><a href="#steps">三步设置</a></li>
+        <li><a href="#news">海外动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">海外观看 · 免流通道 · 省流量</p>
+        <h1>国外b站不收费：海外看哔哩哔哩的省钱方案</h1>
+        <p class="lead">在海外留学、工作或短期旅居，打开哔哩哔哩常常卡在加载圈，或者被提示该地区不可播放。其实内容本身并不收费，真正花钱的是流量、会员特权与线路质量。本页把国外b站不收费的做法拆成六套可执行的方案，从客户端设置到缓存习惯逐条说明，帮你把每个月的开销压到最低。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看六个免流方案</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>6</strong><span>套免流省钱方案</span></li>
+          <li><strong>3</strong><span>步参数化设置</span></li>
+          <li><strong>0</strong><span>额外订阅支出</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="海外用户在笔记本电脑上查看哔哩哔哩播放列表与当月流量使用情况" width="900" height="675" loading="eager">
+        <figcaption>把播放设置与流量统计放在一起看，账单才有得降。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 方案 -->
+  <section id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">SIX WAYS</p>
+        <h2>六套可落地的海外看B站免流方案</h2>
+        <p>按客户端、网络、省流量、会员四个维度整理，支持关键词搜索与标签筛选，点「有用」为方案投票，点「收藏」留待下次查阅。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-field">
+          <label class="visually-hidden" for="planSearch" style="position:absolute;left:-9999px;">搜索方案</label>
+          <input type="search" id="planSearch" placeholder="搜索方案，例如：缓存、清晰度、会员、线路" autocomplete="off">
+        </div>
+        <div class="filter-tags" role="group" aria-label="按类别筛选方案">
+          <button class="filter-tag active" type="button" data-tag="all">全部</button>
+          <button class="filter-tag" type="button" data-tag="客户端">客户端</button>
+          <button class="filter-tag" type="button" data-tag="网络">网络线路</button>
+          <button class="filter-tag" type="button" data-tag="省流量">省流量</button>
+          <button class="filter-tag" type="button" data-tag="会员">会员</button>
+          <button class="filter-tag" type="button" data-tag="账号">账号</button>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的方案，试试「缓存」「清晰度」或「线路」这类更短的关键词。</p>
+
+      <div class="card-grid" id="planGrid">
+        <article class="card" data-labels="客户端 账号" data-text="官方国际客户端通道 海外应用商店 账号同步 镜像安装包">
+          <span class="tag">客户端</span>
+          <h3>官方国际客户端通道</h3>
+          <p>在海外应用商店下载官方客户端，用同一个账号登录，收藏、历史与关注列表自动同步。避开来源不明的镜像安装包，也不用为解锁基础功能额外付费。</p>
+          <div class="card-foot">
+            <button class="like" type="button" data-base="128" aria-pressed="false"><span class="like-label">有用</span> <span class="num">128</span></button>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-labels="网络" data-text="就近节点 线路直连 延迟测试 丢包 DNS 路由绕行">
+          <span class="tag">网络线路</span>
+          <h3>就近节点与线路直连</h3>
+          <p>晚八点到十一点是跨境高峰，先用延迟测试找出绕路节点，再切换本地运营商直连或就近 DNS。线路选对了，一次加载就能播完，不用反复重试白白耗流量。</p>
+          <div class="card-foot">
+            <button class="like" type="button" data-base="96" aria-pressed="false"><span class="like-label">有用</span> <span class="num">96</span></button>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-labels="省流量 网络" data-text="仅WiFi缓存 离线观看 通勤 提前下载 移动网络">
+          <span class="tag">省流量</span>
+          <h3>仅 WiFi 缓存与离线观看</h3>
+          <p>出门前在宿舍或咖啡馆的 WiFi 下缓存三到五集，通勤时段直接离线播放。缓存权限设为仅 WiFi，避免移动网络下自动下载整季内容。</p>
+          <div class="card-foot">
+            <button class="like" type="button" data-base="174" aria-pressed="false"><span class="like-label">有用</span> <span class="num">174</span></button>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-labels="省流量" data-text="清晰度 540P 720P 码率 自动播放 后台预加载">
+          <span class="tag">省流量</span>
+          <h3>清晰度上限设置</h3>
+          <p>把默认清晰度锁定在 540P 或 720P，关闭自动播放与后台预加载。手机屏幕尺寸有限，这一步通常就能砍掉一半以上的跨境流量开销。</p>
+          <div class="card-foot">
+            <button class="like" type="button" data-base="211" aria-pressed="false"><span class="like-label">有用</span> <span class="num">211</span></button>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-labels="会员 账号" data-text="大会员 月度 追番季 活动券 免费试看 年费">
+          <span class="tag">会员</span>
+          <h3>会员权益按需取舍</h3>
+          <p>只在追番季开通月度大会员，配合活动券与免费试看。年费并不是唯一选项，按月购买反而比整年闲置更省钱，也更容易控制预算。</p>
+          <div class="card-foot">
+            <button class="like" type="button" data-base="142" aria-pressed="false"><span class="like-label">有用</span> <span class="num">142</span></button>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-labels="账号 客户端" data-text="账号地区 语言设置 支付方式 验证 订阅列表 重复扣费">
+          <span class="tag">账号</span>
+          <h3>账号地区与语言设置</h3>
+          <p>把账号地区、语言与支付方式一次填准，减少反复验证与误解锁。设置完成后核对一次订阅列表，防止被重复扣费，这在海外尤其重要。</p>
+          <div class="card-foot">
+            <button class="like" type="button" data-base="88" aria-pressed="false"><span class="like-label">有用</span> <span class="num">88</span></button>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 费用解析 -->
+  <section class="analysis" id="analysis">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">COST BREAKDOWN</p>
+        <h2>为什么在国外看B站会产生额外开销</h2>
+        <p>把「内容是否收费」和「流量是否收费」分清，是理解海外观看成本的第一步。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>内容免费，流量不免费</h3>
+          <p>很多人以为国外的哔哩哔哩要额外付费，其实视频播放、弹幕、动态与关注列表的基础功能一直免费。你在海外感受到的「贵」，通常来自三处：跨境流量按量计费、番剧与版权内容的地区授权差异，以及低质量线路导致的重复加载。</p>
+          <h3>地区限制来自授权分区</h3>
+          <p>版权内容按地区分区授权，部分番剧在海外会提示地区限制，这与收费无关，而是授权范围问题。遇到这类提示，改看同一分区的免费内容或关注官方公布的海外可看清单，比反复刷新更省流量。</p>
+          <h3>码率是账单的最大变量</h3>
+          <p>1080P 与 540P 的码率可以相差三到五倍，而在手机屏幕上、尤其在通勤场景下，两者几乎看不出差距。把默认清晰度压下来、打开仅 WiFi 缓存，国外b站不收费的体验就稳定了一半。</p>
+          <ul class="note-list">
+            <li>内容免费 ≠ 流量免费，先分清这两笔账再谈省钱。</li>
+            <li>地区限制源于版权授权范围，不是付费墙，换内容比加速更有效。</li>
+            <li>码率是流量账单的头号变量，清晰度设置比购买加速包更立竿见影。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="留学生在校园 WiFi 环境下使用手机缓存番剧并修改播放清晰度设置" width="900" height="720" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三步设置 -->
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">THREE STEPS</p>
+        <h2>三步把账单降下来</h2>
+        <p>不用改系统、不用买设备，只调整三处习惯，一周内就能看到流量曲线的变化。</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step">
+          <span class="num">01</span>
+          <h3>先测速，再谈省钱</h3>
+          <p>记录晚八点到十一点的延迟与丢包数值。延迟稳定在 150ms 以内、丢包低于 1% 的线路才值得保留，否则优先换 DNS 或改用就近节点。</p>
+        </article>
+        <article class="step">
+          <span class="num">02</span>
+          <h3>把清晰度与缓存写进设置</h3>
+          <p>默认清晰度设为 540P，关闭自动播放与后台预加载，缓存权限限定为仅 WiFi。追番前在家里或图书馆一次缓存三集，通勤路上几乎零流量消耗。</p>
+        </article>
+        <article class="step">
+          <span class="num">03</span>
+          <h3>月底复盘一次</h3>
+          <p>对照系统流量统计与观看时长，找出最耗流量的画质档位与时段，下个月只在这个环节做调整，比盲目购买加速包划算得多。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section class="news" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">NOTES &amp; UPDATES</p>
+        <h2>海外观看动态与实操笔记</h2>
+        <p>来自不同城市的实测记录，内容围绕海外看哔哩哔哩的线路、缓存与账单复盘。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70" alt="夜晚窗前的电脑屏幕显示视频加载进度条与网络延迟数据" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="date">2026-12-20</span>
+            <h3>冬季新番上线，晚间高峰提前到二十点</h3>
+            <p>多座城市的实测反馈显示，高峰时段从以前的二十一点提前到二十点，建议把缓存时间挪到下午或上午，避开拥堵时段再下载。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="手机端离线缓存列表示意图，显示已缓存的三集番剧与清晰度标记" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="date">2026-12-08</span>
+            <h3>客户端缓存策略小改版，离线清晰度可选更细</h3>
+            <p>离线缓存现在可以单独指定清晰度，与在线播放分开设置。把离线档位设在 720P、在线档位设在 540P，是目前最省流量的组合。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="桌面上的月度流量统计笔记与笔记本，记录观看时长与清晰度档位" width="800" height="500" loading="lazy">
+          <div class="body">
+            <span class="date">2026-11-26</span>
+            <h3>学期末账单复盘：三种最常见的浪费</h3>
+            <p>忘记关自动播放、缓存权限没限制、长时间留在 1080P，是复盘中出现频率最高的三项浪费，逐条改掉后平均可省下三成流量。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="quotes">
+        <blockquote class="quote">
+          「按缓存那一条做，一个月少了两三个 G 的移动流量，追番还更安心。」
+          <cite>林同学 · 英国曼彻斯特</cite>
+        </blockquote>
+        <blockquote class="quote">
+          「延迟测试那一步最有价值，我原来以为是会员问题，其实是线路在绕路。」
+          <cite>陈先生 · 加拿大温哥华</cite>
+        </blockquote>
+        <blockquote class="quote">
+          「默认清晰度调到 540P 之后，地铁上看番再没卡过，账单一分没多。」
+          <cite>周同学 · 日本大阪</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于国外b站不收费的常见问题</h2>
+        <p>点击问题即可展开，答案均来自实际使用场景的整理。</p>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国外b站不收费是真的吗？</button>
+          <div class="faq-a"><p>内容本身一直免费，弹幕、动态、关注列表与大部分视频都不需要额外付费。海外的成本主要来自跨境流量、会员特权和线路质量，把这三项管好就能长期保持低成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么番剧会提示地区限制？</button>
+          <div class="faq-a"><p>版权内容按地区分区授权，部分番剧在海外无法播放属于授权范围问题，并不是付费墙。可以改看同一分区的免费内容，或关注官方公布的海外可看清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">留学期间用手机流量看会超支吗？</button>
+          <div class="faq-a"><p>把默认清晰度压到 540P，缓存权限设为仅 WiFi，出门前先离线缓存，通勤时段离线播放，基本不会出现流量超支。关键是别让自动播放和后台预加载替你决定用量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大会员在海外还能用吗？</button>
+          <div class="faq-a"><p>会员权益以账号地区与授权规则为准，部分内容会因分区不同而变化。建议只在追番季开通月度会员，配合活动券使用，避免整年闲置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要额外购买加速服务吗？</button>
+          <div class="faq-a"><p>先测延迟和丢包再决定。延迟稳定在 150ms 以内、丢包低于 1% 的线路足够流畅，盲目购买加速包往往只是多一笔支出。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这份省钱清单带走</h2>
+          <p>先测速，再设清晰度，月底复盘一次。三步走完，海外看哔哩哔哩的账单会变得可预期。</p>
+        </div>
+        <button class="btn btn-ghost" type="button" data-toast="省钱清单已加入你的待办：先测速 → 再设清晰度 → 月底复盘">获取省钱清单</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="logo">国外b站不收费</p>
+      <p>面向海外留学生与长期旅居用户的观看经验整理，聚焦海外看B站免流、缓存设置与账单复盘，帮助你在不同时区里把流量花在该花的地方。</p>
+      <p>关键词：国外b站不收费 · 海外看B站免流 · 哔哩哔哩省钱攻略</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#plans">省钱方案</a></li>
+        <li><a href="#analysis">费用解析</a></li>
+        <li><a href="#steps">三步设置</a></li>
+        <li><a href="#news">海外动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门话题</h3>
+      <ul>
+        <li><a href="#plans">仅 WiFi 缓存怎么做</a></li>
+        <li><a href="#analysis">地区限制与版权分区</a></li>
+        <li><a href="#steps">延迟与丢包怎么测</a></li>
+        <li><a href="#faq">月度大会员是否值得</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 国外b站不收费 · 内容为海外观看经验整理，实际体验因线路与地区而异</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function () {
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 880) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 通用 Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2400);
+  }
+  document.querySelectorAll('[data-toast]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      toast(btn.getAttribute('data-toast'));
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function () {
+    var url = window.location.href;
+    function done() {
+      toast('链接已复制，可分享给同在海外追番的朋友');
+    }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      done();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('planSearch');
+  var tagButtons = document.querySelectorAll('.filter-tag');
+  var cards = document.querySelectorAll('#planGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var labels = card.getAttribute('data-labels') || '';
+      var haystack = (card.getAttribute('data-text') || '') + ' ' +
+        card.querySelector('h3').textContent + ' ' +
+        card.querySelector('p').textContent + ' ' + labels;
+      haystack = haystack.toLowerCase();
+      var tagOk = activeTag === 'all' || labels.indexOf(activeTag) !== -1;
+      var qOk = !q || haystack.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.hidden = visible > 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      tagButtons.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.querySelector('.num').textContent = on ? base + 1 : base;
+      btn.querySelector('.like-label').textContent = on ? '已赞' : '有用';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      if (!on) toast('已收藏该方案，下次回到本页可继续查看');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 560);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
